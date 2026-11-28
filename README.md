@@ -8,9 +8,6 @@ I build and experiment with software systems spanning deep learning, backend dev
 
 [![GitHub](https://img.shields.io/badge/GitHub-adityabagchi24-181717?style=for-the-badge&logo=github)](https://github.com/adityabagchi24)
 [![Email](https://img.shields.io/badge/Email-Contact%20me-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:aditya.bagchi006@gmail.com)
-
-**Open to internship opportunities in AI/ML, Software Engineering, and Systems Engineering.**
-
 </div>
 
 ---
